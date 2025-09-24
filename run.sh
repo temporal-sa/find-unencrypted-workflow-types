@@ -1,0 +1,6 @@
+export TEMPORAL_CLOUD_ADDRESS=""
+export TEMPORAL_CLOUD_NAMESPACE=""
+export TEMPORAL_CLOUD_CERT_PATH=""
+export TEMPORAL_CLOUD_KEY_PATH=""
+
+uv run main.py
